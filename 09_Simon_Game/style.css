@@ -1,5 +1,14 @@
-body{
+body {
     text-align: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -5px;
+    background: url(background_img.jpg) center / cover no-repeat;
+    filter: blur(3px) brightness(0.7);
+    z-index: -1;
 }
 
 .btn-container{
@@ -11,8 +20,8 @@ body{
     height: 200px;
     width: 200px;
     border-radius: 20%;
-    border: 5px solid black;
-    margin: 40px 20px;
+    border: 5px solid rgb(146, 146, 146);
+    margin: 20px 20px;
 }
 
 .red{
@@ -35,4 +44,12 @@ body{
 
 .game-over{
     background-color: red;
+}
+
+#error{
+    color: red;
+}
+
+h1, h2{
+    color: white;
 }
